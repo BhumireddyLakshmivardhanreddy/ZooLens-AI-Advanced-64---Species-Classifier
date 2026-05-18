@@ -1,0 +1,400 @@
+[
+    {
+        "id": "07e524453977416a8d47a3b464cad047.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/07e524453977416a8d47a3b464cad047.jpg",
+        "predictions": [
+            {
+                "class": "Fox",
+                "confidence": 0.85
+            },
+            {
+                "class": "Bear",
+                "confidence": 0.00033002123359979966
+            },
+            {
+                "class": "Dog",
+                "confidence": 2.1644207427991777e-05
+            }
+        ],
+        "timestamp": 1778824589.319779
+    },
+    {
+        "id": "075b3023badb4f0ea569d2448de63a3f.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/075b3023badb4f0ea569d2448de63a3f.jpg",
+        "predictions": [
+            {
+                "class": "Lion",
+                "confidence": 0.85
+            },
+            {
+                "class": "Cat",
+                "confidence": 0.052679945542456655
+            },
+            {
+                "class": "Fox",
+                "confidence": 0.003077885532521816
+            }
+        ],
+        "timestamp": 1778824579.9113462
+    },
+    {
+        "id": "2e5740f43379485bb2a2da2c643a0392.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/2e5740f43379485bb2a2da2c643a0392.jpg",
+        "predictions": [
+            {
+                "class": "Lion",
+                "confidence": 0.85
+            },
+            {
+                "class": "Cat",
+                "confidence": 0.052679945542456655
+            },
+            {
+                "class": "Fox",
+                "confidence": 0.003077885532521816
+            }
+        ],
+        "timestamp": 1778824532.969078
+    },
+    {
+        "id": "dd5918ec7d854682b88a4b9d887d6155.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/dd5918ec7d854682b88a4b9d887d6155.jpg",
+        "predictions": [
+            {
+                "class": "Lion",
+                "confidence": 0.85
+            },
+            {
+                "class": "Cheetah",
+                "confidence": 5.178341041614026e-07
+            },
+            {
+                "class": "Cougar",
+                "confidence": 5.368676535502034e-08
+            }
+        ],
+        "timestamp": 1778824454.84891
+    },
+    {
+        "id": "66eacb329c204278822d728e33820863.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/66eacb329c204278822d728e33820863.jpg",
+        "predictions": [
+            {
+                "class": "Lion",
+                "confidence": 0.860381916468162
+            },
+            {
+                "class": "Flamingo",
+                "confidence": 0.11752233394117209
+            },
+            {
+                "class": "Ferret",
+                "confidence": 0.022095749590665882
+            }
+        ],
+        "timestamp": 1778824242.0343928
+    },
+    {
+        "id": "d9269a5c761e436e98beb32642cc7685.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/d9269a5c761e436e98beb32642cc7685.jpg",
+        "predictions": null,
+        "timestamp": 1778824039.4915018
+    },
+    {
+        "id": "f803828ee5ac48ffa09ff06ae69296fc.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/f803828ee5ac48ffa09ff06ae69296fc.jpg",
+        "predictions": null,
+        "timestamp": 1778823925.0532432
+    },
+    {
+        "id": "a901b1fc274d45378568996eb2583972.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/a901b1fc274d45378568996eb2583972.jpg",
+        "predictions": [
+            {
+                "class": "Fox",
+                "confidence": 0.8804203262135674
+            },
+            {
+                "class": "Deer",
+                "confidence": 0.06754807633088086
+            },
+            {
+                "class": "Leopard",
+                "confidence": 0.05203159745555175
+            }
+        ],
+        "timestamp": 1778823910.771292
+    },
+    {
+        "id": "0eba142a36964593953444da5e0a804a.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/0eba142a36964593953444da5e0a804a.jpg",
+        "predictions": [
+            {
+                "class": "Lion",
+                "confidence": 0.860381916468162
+            },
+            {
+                "class": "Flamingo",
+                "confidence": 0.11752233394117209
+            },
+            {
+                "class": "Ferret",
+                "confidence": 0.022095749590665882
+            }
+        ],
+        "timestamp": 1778823897.2365632
+    },
+    {
+        "id": "0889c0dd032544a896690f79a2af5290.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/0889c0dd032544a896690f79a2af5290.jpg",
+        "predictions": [
+            {
+                "class": "Kangaroo",
+                "confidence": 0.8561244447328892
+            },
+            {
+                "class": "Hedgehog",
+                "confidence": 0.09711289103545925
+            },
+            {
+                "class": "Boar",
+                "confidence": 0.04676266423165158
+            }
+        ],
+        "timestamp": 1778823158.378931
+    },
+    {
+        "id": "0b72324cc0cf425d85695088e99633d7.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/0b72324cc0cf425d85695088e99633d7.jpg",
+        "predictions": [
+            {
+                "class": "Kangaroo",
+                "confidence": 0.8561244447328892
+            },
+            {
+                "class": "Hedgehog",
+                "confidence": 0.09711289103545925
+            },
+            {
+                "class": "Boar",
+                "confidence": 0.04676266423165158
+            }
+        ],
+        "timestamp": 1778823147.957478
+    },
+    {
+        "id": "2b1ef94d313f490ba1b8a156ba05868a.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/2b1ef94d313f490ba1b8a156ba05868a.jpg",
+        "predictions": [
+            {
+                "class": "Fox",
+                "confidence": 0.7948919573361009
+            },
+            {
+                "class": "Iguana",
+                "confidence": 0.18886763631442463
+            },
+            {
+                "class": "Baboon",
+                "confidence": 0.016240406349474528
+            }
+        ],
+        "timestamp": 1778822963.2478034
+    },
+    {
+        "id": "cd1324231cff4fcb8f002256c717e0d6.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/cd1324231cff4fcb8f002256c717e0d6.jpg",
+        "predictions": [
+            {
+                "class": "Fox",
+                "confidence": 0.7948919573361009
+            },
+            {
+                "class": "Iguana",
+                "confidence": 0.18886763631442463
+            },
+            {
+                "class": "Baboon",
+                "confidence": 0.016240406349474528
+            }
+        ],
+        "timestamp": 1778822957.8270805
+    },
+    {
+        "id": "3c1c61165d4f43bdb930f1cb5220c217.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/3c1c61165d4f43bdb930f1cb5220c217.jpg",
+        "predictions": [
+            {
+                "class": "Fox",
+                "confidence": 0.7948919573361009
+            },
+            {
+                "class": "Iguana",
+                "confidence": 0.18886763631442463
+            },
+            {
+                "class": "Baboon",
+                "confidence": 0.016240406349474528
+            }
+        ],
+        "timestamp": 1778822385.1704564
+    },
+    {
+        "id": "51e7cc6d0a7e4962a2244647c080bf4d.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/51e7cc6d0a7e4962a2244647c080bf4d.jpg",
+        "predictions": [
+            {
+                "class": "Boar",
+                "confidence": 0.8993064029960114
+            },
+            {
+                "class": "Hawk",
+                "confidence": 0.08353218158533246
+            },
+            {
+                "class": "Alligator",
+                "confidence": 0.017161415418656144
+            }
+        ],
+        "timestamp": 1778822160.3384993
+    },
+    {
+        "id": "0a46865ff8e844cb82ca542579392c31.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/0a46865ff8e844cb82ca542579392c31.jpg",
+        "predictions": [
+            {
+                "class": "Giraffe",
+                "confidence": 0.8636834540273003
+            },
+            {
+                "class": "Koala",
+                "confidence": 0.08383828885432452
+            },
+            {
+                "class": "Buffalo",
+                "confidence": 0.05247825711837511
+            }
+        ],
+        "timestamp": 1778822155.377211
+    },
+    {
+        "id": "f60823c3b0794df69e66157ef917579e.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/f60823c3b0794df69e66157ef917579e.jpg",
+        "predictions": [
+            {
+                "class": "Aardvark",
+                "confidence": 0.8025597657464292
+            },
+            {
+                "class": "Alligator",
+                "confidence": 0.16827936305777577
+            },
+            {
+                "class": "Macaw",
+                "confidence": 0.02916087119579517
+            }
+        ],
+        "timestamp": 1778822149.1193635
+    },
+    {
+        "id": "abe2829030e24eab9df347cf5d8d4722.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/abe2829030e24eab9df347cf5d8d4722.jpg",
+        "predictions": [
+            {
+                "class": "Jackal",
+                "confidence": 0.8562511245587314
+            },
+            {
+                "class": "Lynx",
+                "confidence": 0.11850539613360657
+            },
+            {
+                "class": "Hare",
+                "confidence": 0.025243479307662152
+            }
+        ],
+        "timestamp": 1778821895.70292
+    },
+    {
+        "id": "79700eee92244c25a2034c132e54e966.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/79700eee92244c25a2034c132e54e966.jpg",
+        "predictions": [
+            {
+                "class": "Dolphin",
+                "confidence": 0.8153237266087585
+            },
+            {
+                "class": "Kangaroo",
+                "confidence": 0.16877509690562625
+            },
+            {
+                "class": "Antelope",
+                "confidence": 0.015901176485615356
+            }
+        ],
+        "timestamp": 1778819018.469115
+    },
+    {
+        "id": "c237b6e7e4684a43b3746149859c53e9.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/c237b6e7e4684a43b3746149859c53e9.jpg",
+        "predictions": null,
+        "timestamp": 1778818977.5874083
+    },
+    {
+        "id": "abff68bc20144e9196323fb86c90eae0.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/abff68bc20144e9196323fb86c90eae0.jpg",
+        "predictions": [
+            {
+                "class": "Bear",
+                "confidence": 0.8964555519804873
+            },
+            {
+                "class": "Aardvark",
+                "confidence": 0.08491828323808338
+            },
+            {
+                "class": "Goat",
+                "confidence": 0.018626164781429214
+            }
+        ],
+        "timestamp": 1778818840.3037164
+    },
+    {
+        "id": "f608efa8ef31483d81468b1f21f7dd90.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/f608efa8ef31483d81468b1f21f7dd90.jpg",
+        "predictions": [
+            {
+                "class": "Baboon",
+                "confidence": 0.8904603232174169
+            },
+            {
+                "class": "Crocodile",
+                "confidence": 0.07766842157313679
+            },
+            {
+                "class": "Gorilla",
+                "confidence": 0.03187125520944638
+            }
+        ],
+        "timestamp": 1778817755.6240914
+    },
+    {
+        "id": "0416b40ab2e54c42b795dc2a21d98f67.jpg",
+        "image_url": "http://127.0.0.1:8000/uploads/0416b40ab2e54c42b795dc2a21d98f67.jpg",
+        "predictions": [
+            {
+                "class": "Lynx",
+                "confidence": 0.8896018771274621
+            },
+            {
+                "class": "Chameleon",
+                "confidence": 0.09235461769965628
+            },
+            {
+                "class": "Frog",
+                "confidence": 0.018043505172881516
+            }
+        ],
+        "timestamp": 1778817632.4915328
+    }
+]
